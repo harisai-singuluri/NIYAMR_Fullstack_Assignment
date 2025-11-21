@@ -1,0 +1,9 @@
+body{ font-family: system-ui, sans-serif; background:#f6f9fc; color:#111; padding:20px;}
+.container{ max-width:860px; margin:0 auto;}
+.card{ background:#fff; padding:14px; margin:10px 0; border-radius:10px; box-shadow:0 6px 20px rgba(20,30,50,0.06);}
+input[type=file]{ display:block; margin-top:8px;}
+input[type=text], input{ width:100%; padding:8px; margin:6px 0; border-radius:6px; border:1px solid #ddd;}
+button{ padding:10px 16px; border-radius:8px; border:0; background:#2563eb; color:#fff; cursor:pointer;}
+table{ width:100%; border-collapse:collapse; margin-top:12px;}
+th,td{ border:1px solid #eee; padding:8px; text-align:left; font-size:13px;}
+.hidden{ display:none;}

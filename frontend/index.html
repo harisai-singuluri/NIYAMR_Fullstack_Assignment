@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>NIYAMR PDF Rule Checker</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>NIYAMR PDF Rule Checker</h1>
+    <div class="card">
+      <label>Upload PDF (2-10 pages)</label>
+      <input id="pdf" type="file" accept="application/pdf"/>
+    </div>
+    <div class="card">
+      <label>Rule 1</label>
+      <input id="r1" placeholder="e.g. The document must have a purpose section."/>
+      <label>Rule 2</label>
+      <input id="r2" placeholder="e.g. The document must mention at least one date."/>
+      <label>Rule 3</label>
+      <input id="r3" placeholder="e.g. The document must define at least one term."/>
+    </div>
+    <div class="card">
+      <button id="check">Check Document</button>
+    </div>
+    <div id="status"></div>
+    <table id="results" class="hidden">
+      <thead><tr><th>Rule</th><th>Status</th><th>Evidence</th><th>Reasoning</th><th>Confidence</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>
